@@ -1,0 +1,17 @@
+{
+  "original_archivo": "TresCantos_PNOA_1km.tif",
+  "original_sha256": "e81ad60d99154a82d9b2975a749817475b98f614ed3e77ec9e21a82a0be4f935",
+  "recorte_original_resolucion_m": 0.25,
+  "incluido_archivo": "datos/pnoa_sector.tif",
+  "incluido_sha256": "b7a017f7b8dc45e52891f80186a25b6392d20f7d1b01ef0edbe25a3c61a66913",
+  "incluido_resolucion_m": 0.5,
+  "proyeccion": "EPSG:25830",
+  "cuadro": [
+    443427.0,
+    4498455.0,
+    444427.0,
+    4499455.0
+  ],
+  "metodo": "resampling.average rasterio; JPEG quality 92 YCBCR; ortofotografia visual, no ortorectificacion nueva",
+  "uso": "inspeccion visual; no se usa para calculo SNR/MILP/DE"
+}
