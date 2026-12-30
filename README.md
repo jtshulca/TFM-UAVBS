@@ -6,8 +6,8 @@ Jeniffer Tatiana Shulca Quinaupa
 ## Instalación y ejecución
 
 ```bash
-python -m pip install -r requirements.txt
-python main.py
+py -m pip install -r requirements.txt
+py main.py
 ```
 
 La ejecución calcula las 33 configuraciones de la campaña principal y sus 33 referencias de cobertura, las búsquedas espaciales, los análisis de sensibilidad y las comprobaciones SINR. Genera resultados, tablas de datos y figuras en una nueva carpeta de `salidas/`.
@@ -17,7 +17,7 @@ La ejecución calcula las 33 configuraciones de la campaña principal y sus 33 r
 Editar `configuracion.json` (o copiarlo y utilizar `--config ruta.json`) y ejecutar:
 
 ```bash
-python main.py --modo escenario
+py main.py --modo escenario
 ```
 
 - `usuarios`: identificadores únicos, coordenadas locales en metros y demanda UL en bit/s. Se pueden añadir o eliminar usuarios.
@@ -30,7 +30,7 @@ El resultado incluye K, posiciones, asociación, cobertura, servicio, carga y co
 
 ## Verificación
 
-`python main.py --modo pruebas` ejecuta las pruebas independientes. Las seis pruebas de integración que requieren la campaña se ejecutan al finalizar el modo completo.
+`py main.py --modo pruebas` ejecuta las pruebas independientes. Las seis pruebas de integración que requieren la campaña se ejecutan al finalizar el modo completo.
 
 ## Organización y datos
 
