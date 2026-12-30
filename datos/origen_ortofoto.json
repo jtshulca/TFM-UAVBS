@@ -13,5 +13,5 @@
     4499455.0
   ],
   "metodo": "resampling.average rasterio; JPEG quality 92 YCBCR; ortofotografia visual, no ortorectificacion nueva",
-  "uso": "inspeccion visual"
+  "uso": "inspeccion visual; no se usa para calculo SNR/MILP/DE"
 }
