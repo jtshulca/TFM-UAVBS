@@ -1,0 +1,11 @@
+{
+  "fuente": "IGN/CNIG — MDT05 y PNOA",
+  "crs": "EPSG:25830",
+  "datos": {
+    "datos/mdt05_sector.tif": "90311cc1acd7e2653abfa031d20792196d6a3397884d7319e141e6aa06a3e743",
+    "datos/origen_ortofoto.json": "df6403f88b1d07fee271605c82cf5642ef1fd2ffe4aa3ccf362ab1158b56564e",
+    "datos/MDT05_Tres_Cantos_3x3km.tif": "1b263520b12eb59cbf31b8f57f21c6a743daaf1a7a615c6a5f1ce849d050aa67",
+    "datos/escenario_34ue.json": "22f022cfccd2dd49298eddbba277c4e0eea79fb484d7341d27b6f3d7a1b206c7",
+    "datos/pnoa_sector.tif": "b7a017f7b8dc45e52891f80186a25b6392d20f7d1b01ef0edbe25a3c61a66913"
+  }
+}

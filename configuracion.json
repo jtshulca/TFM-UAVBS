@@ -1,0 +1,306 @@
+{
+  "mdt": "datos/mdt05_sector.tif",
+  "origen_utm_m": [
+    443427,
+    4498455
+  ],
+  "area": {
+    "lx_m": 1000,
+    "ly_m": 1000,
+    "hmin_m": 40,
+    "hmax_m": 120
+  },
+  "altura_ue_m": 0.0,
+  "radio": {
+    "fc_hz": 3500000000.0,
+    "b_ch_hz": 20000000.0,
+    "b_ul_eq_hz": 10000000.0,
+    "p_ue_dbm": 23,
+    "g_ue_dbi": 0,
+    "g_uav_dbi": 0,
+    "noise_figure_db": 5,
+    "loss_misc_db": 0,
+    "margin_cov_db": 3,
+    "environment": "suburbano"
+  },
+  "busqueda": {
+    "max_k": null,
+    "semilla": 2,
+    "maxiter": 30,
+    "popsize": 7
+  },
+  "usuarios": [
+    {
+      "id": "UE01",
+      "grupo": "A",
+      "x_m": 231.335,
+      "y_m": 506.212,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE02",
+      "grupo": "A",
+      "x_m": 245.882,
+      "y_m": 487.859,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE03",
+      "grupo": "A",
+      "x_m": 277.463,
+      "y_m": 550.093,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE04",
+      "grupo": "A",
+      "x_m": 204.288,
+      "y_m": 508.922,
+      "perfil": "audiovisual",
+      "r_ul_bps": 2000000
+    },
+    {
+      "id": "UE05",
+      "grupo": "A",
+      "x_m": 335.34,
+      "y_m": 490.191,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE06",
+      "grupo": "A",
+      "x_m": 258.69,
+      "y_m": 584.806,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE07",
+      "grupo": "A",
+      "x_m": 333.918,
+      "y_m": 449.566,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE08",
+      "grupo": "A",
+      "x_m": 223.209,
+      "y_m": 446.386,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE09",
+      "grupo": "A",
+      "x_m": 281.692,
+      "y_m": 544.155,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE10",
+      "grupo": "A",
+      "x_m": 237.86,
+      "y_m": 542.943,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE11",
+      "grupo": "A",
+      "x_m": 335.105,
+      "y_m": 543.703,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE12",
+      "grupo": "A",
+      "x_m": 264.048,
+      "y_m": 502.771,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE13",
+      "grupo": "A",
+      "x_m": 324.515,
+      "y_m": 509.198,
+      "perfil": "audiovisual",
+      "r_ul_bps": 2000000
+    },
+    {
+      "id": "UE14",
+      "grupo": "A",
+      "x_m": 267.765,
+      "y_m": 429.471,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE15",
+      "grupo": "A",
+      "x_m": 281.974,
+      "y_m": 584.511,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE16",
+      "grupo": "A",
+      "x_m": 216.688,
+      "y_m": 534.441,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE17",
+      "grupo": "A",
+      "x_m": 262.653,
+      "y_m": 457.954,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE18",
+      "grupo": "B",
+      "x_m": 740.604,
+      "y_m": 431.34,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE19",
+      "grupo": "B",
+      "x_m": 805.048,
+      "y_m": 519.323,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE20",
+      "grupo": "B",
+      "x_m": 688.199,
+      "y_m": 568.75,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE21",
+      "grupo": "B",
+      "x_m": 720.939,
+      "y_m": 423.827,
+      "perfil": "audiovisual",
+      "r_ul_bps": 2000000
+    },
+    {
+      "id": "UE22",
+      "grupo": "B",
+      "x_m": 793.841,
+      "y_m": 459.549,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE23",
+      "grupo": "B",
+      "x_m": 775.363,
+      "y_m": 580.466,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE24",
+      "grupo": "B",
+      "x_m": 700.41,
+      "y_m": 439.21,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE25",
+      "grupo": "B",
+      "x_m": 790.191,
+      "y_m": 546.31,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE26",
+      "grupo": "B",
+      "x_m": 701.104,
+      "y_m": 562.487,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE27",
+      "grupo": "B",
+      "x_m": 749.629,
+      "y_m": 483.875,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE28",
+      "grupo": "B",
+      "x_m": 731.089,
+      "y_m": 462.155,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE29",
+      "grupo": "B",
+      "x_m": 814.195,
+      "y_m": 520.333,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE30",
+      "grupo": "B",
+      "x_m": 695.566,
+      "y_m": 493.226,
+      "perfil": "audiovisual",
+      "r_ul_bps": 2000000
+    },
+    {
+      "id": "UE31",
+      "grupo": "B",
+      "x_m": 810.834,
+      "y_m": 484.066,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE32",
+      "grupo": "B",
+      "x_m": 804.628,
+      "y_m": 479.628,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE33",
+      "grupo": "B",
+      "x_m": 796.633,
+      "y_m": 451.839,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    },
+    {
+      "id": "UE34",
+      "grupo": "B",
+      "x_m": 736.15,
+      "y_m": 527.85,
+      "perfil": "operativo",
+      "r_ul_bps": 384000
+    }
+  ]
+}
