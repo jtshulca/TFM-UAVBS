@@ -38,5 +38,3 @@ El resultado incluye K, posiciones, asociación, cobertura, servicio, carga y co
 - `datos/`: entradas del caso de estudio, MDT05 y ortofotografía PNOA.
 - `tests/`: pruebas del modelo y de integración.
 - `procedencia.json`: huellas SHA-256 de los datos de entrada.
-
-Cartografía: Instituto Geográfico Nacional / Centro Nacional de Información Geográfica (IGN/CNIG), MDT05 y PNOA, [Centro de Descargas](https://centrodedescargas.cnig.es/). Se incluyen los recortes empleados.
